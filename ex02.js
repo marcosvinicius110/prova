@@ -3,4 +3,4 @@ let num2 = 5;
 let multiplicação = num1 * num2;
 let soma = num1 + num2;
 let subtração = num1 - num2;
-console.log("soma $ {soma} subtração $ {subtração} multiplicação $ {multiplicação}");
+console.log("soma ${soma} subtração $ {subtração} multiplicação $ {multiplicação}");
