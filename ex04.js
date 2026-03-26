@@ -4,5 +4,5 @@ if (nota => 7){
 }else if (nota => 5){
     console.log("recuperação")
 }else{
-    console.log
+    console.log("reprovado")
 }
